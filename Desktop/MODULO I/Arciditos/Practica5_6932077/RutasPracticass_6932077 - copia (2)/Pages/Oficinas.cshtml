@@ -1,0 +1,25 @@
+﻿@page
+@model RutasPracticass_6932077.Pages.OficinasModel
+@{
+    var mensajeBienvenida = "Hola, este es mi sitio en razor pages";
+}
+@{
+    string[] visitants = { "Santi", "Mica", "Marcos", "Ivan" };
+}
+@{
+    var x = 0;
+}
+@while (x < visitants.Length)
+{
+    <p>Visitante:@visitants[x]</p>
+    x++;
+}
+
+
+
+
+<h1>Oficinas de la empresa</h1>
+<h1>Oficinas de la empresa número @Model.id</h1>
+<p>@DateTime.Now</p>
+<p>@@gmail.com</p>
+<a href="mailto:Santi@gmail.com">Santi@gmail.com</a>

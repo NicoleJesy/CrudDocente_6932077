@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gxand\\OneDrive\\Escritorio\\Practica5_6932077\\RutasPracticass_6932077\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C4CE7D5-CCCA-DAFB-B0E2-2A5B60DB75F1}|RutasPracticass_6932077.csproj|c:\\users\\gxand\\onedrive\\escritorio\\practica5_6932077\\rutaspracticass_6932077\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C4CE7D5-CCCA-DAFB-B0E2-2A5B60DB75F1}|RutasPracticass_6932077.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\gxand\\OneDrive\\Escritorio\\Practica5_6932077\\RutasPracticass_6932077\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\gxand\\OneDrive\\Escritorio\\Practica5_6932077\\RutasPracticass_6932077\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-26T00:40:00.173Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

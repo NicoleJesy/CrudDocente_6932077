@@ -1,0 +1,32 @@
+﻿@page
+@model RutasPracticass_6932077.Pages.ClientesModel
+@{
+}
+<h1 class="mb-4">Listado de Clientes</h1>
+
+<table class="table table-striped table-bordered">
+    <thead class="thead-dark">
+        <tr>
+            <th>#</th>
+            <th>Nombre del Cliente</th>
+        </tr>
+    </thead>
+    <tbody>
+        @{
+
+            int contador = 1;
+        }
+
+        @foreach (var cliente in Model.LstClientes)
+        {
+            <tr>
+                <td>@contador</td>
+                
+                <td>@cliente</td>
+            </tr>
+            
+
+            contador++;
+        }
+    </tbody>
+</table>

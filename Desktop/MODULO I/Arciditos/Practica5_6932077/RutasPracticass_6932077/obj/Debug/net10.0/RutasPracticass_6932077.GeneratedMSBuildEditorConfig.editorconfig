@@ -1,0 +1,99 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFramework = net10.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.RootNamespace = RutasPracticass_6932077
+build_property.RootNamespace = RutasPracticass_6932077
+build_property.ProjectDir = C:\Users\gxand\OneDrive\Escritorio\Practica5_6932077\RutasPracticass_6932077\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\gxand\OneDrive\Escritorio\Practica5_6932077\RutasPracticass_6932077
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Clientes/CrearCliente.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50ZXNcQ3JlYXJDbGllbnRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Clientes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50ZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/EmpleadosContables/CrearEmpleadoContable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW1wbGVhZG9zQ29udGFibGVzXENyZWFyRW1wbGVhZG9Db250YWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/EmpleadosContables/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW1wbGVhZG9zQ29udGFibGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/EmpleadosDevelopers/CrearEmpleadoDeveloper.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW1wbGVhZG9zRGV2ZWxvcGVyc1xDcmVhckVtcGxlYWRvRGV2ZWxvcGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/EmpleadosDevelopers/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW1wbGVhZG9zRGV2ZWxvcGVyc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Empleados/CrearEmpleados.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW1wbGVhZG9zXENyZWFyRW1wbGVhZG9zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Empleados/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW1wbGVhZG9zXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Oficinas/CrearOficina.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT2ZpY2luYXNcQ3JlYXJPZmljaW5hLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Oficinas/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT2ZpY2luYXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/gxand/OneDrive/Escritorio/Practica5_6932077/RutasPracticass_6932077/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-7ad1p2wz9n
